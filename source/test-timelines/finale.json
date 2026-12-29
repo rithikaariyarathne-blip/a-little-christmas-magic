@@ -1,0 +1,12 @@
+{
+  "slug": "t-finale", "title": "Test Finale", "size": [1920, 1080], "fps": 24,
+  "seed": 221, "bpm": 92.31, "beatOffset": 0.07, "score": "off", "music": "media/track.mp3", "poster": 1, "hero": "media/card.png",
+  "scenes": [
+    {"id": "e-wide", "length": 4, "world": "finale", "camera": "drift", "actor": "stand", "weather": "snow", "grade": "warm", "card": "none",
+     "path": [[0, 0.5, 2.7, 8.8, 0, 2.9, -1.0, 0, 46], [1, 0.35, 2.5, 7.4, 0, 2.8, -1.2, 0, 46]]},
+    {"id": "e-joy", "length": 3, "world": "finale", "camera": "drift", "actor": "joy", "weather": "snow", "grade": "warm", "card": "float",
+     "path": [[0, 0.8, 2.05, 6.2, 0.35, 2.15, 0.8, 0, 42], [1, 0.65, 2.0, 5.6, 0.38, 2.12, 0.8, 0, 42]]},
+    {"id": "e-card", "length": 3, "world": "finale", "camera": "drift", "actor": "look-up", "weather": "snow", "grade": "warm", "card": "beside",
+     "path": [[0, 1.6, 1.95, 3.3, 1.0, 1.95, 1.1, 0, 40], [1, 1.35, 1.97, 3.0, 1.05, 1.95, 1.1, 0, 40]]}
+  ]
+}

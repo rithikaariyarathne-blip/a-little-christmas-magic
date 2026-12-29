@@ -1,0 +1,15 @@
+{
+  "slug": "last-light", "title": "The Last Light", "size": [1080,1920], "fps": 30,
+  "seed": 221, "bpm": 90, "score": "ember", "poster": 2.4,
+  "scenes": [
+    {"id":"lost", "length":4, "world":"ridge", "camera":"push", "actor":"walk", "weather":"snow", "exit":"lift",
+      "cues":[{"at":0.15, "until":3.7, "text":"When stars\nfall", "style":"rise", "font":"serif"}],
+      "sfx":[{"at":0.7,"type":"bell"},{"at":3.48,"type":"wind"}]},
+    {"id":"carry", "length":4, "world":"grove", "camera":"track", "actor":"look", "weather":"embers", "exit":"flare",
+      "cues":[{"at":0.28,"until":3.75,"text":"carry one", "font":"serif", "style":"arc"}],
+      "sfx":[{"at":0.7,"type":"spark"},{"at":3.55,"type":"whoosh"}]},
+    {"id":"home", "length":4, "world":"lake", "camera":"pull", "actor":"reach", "weather":"embers",
+      "cues":[{"at":0.2, "until":3.85, "text":"HOME", "style":"scatter", "y":5.64}],
+      "sfx":[{"at":0.4,"type":"chime"},{"at":2.6,"type":"bell"}]}
+  ]
+}

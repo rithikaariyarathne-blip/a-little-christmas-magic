@@ -1,0 +1,157 @@
+{
+ "slug": "t-slab",
+ "title": "Test Slab",
+ "size": [
+  2560,
+  1440
+ ],
+ "fps": 24,
+ "seed": 221,
+ "bpm": 92.31,
+ "beatOffset": 0.07,
+ "score": "off",
+ "music": "media/track.mp3",
+ "poster": 1,
+ "hero": "media/card_slab.png",
+ "scenes": [
+  {
+   "id": "sl-emerge",
+   "length": 3.5,
+   "world": "clearing",
+   "camera": "drift",
+   "actor": "amaze",
+   "weather": "snow",
+   "grade": "warm",
+   "gift": "gone",
+   "card": "emerge",
+   "path": [
+    [
+     0,
+     0.6,
+     1.9,
+     5.8,
+     0,
+     1.8,
+     0.9,
+     0,
+     42
+    ],
+    [
+     1,
+     0.55,
+     1.88,
+     5.4,
+     0,
+     1.82,
+     0.9,
+     0,
+     42
+    ]
+   ]
+  },
+  {
+   "id": "sl-close",
+   "length": 2.5,
+   "world": "clearing",
+   "camera": "drift",
+   "actor": "admire",
+   "weather": "none",
+   "grade": "warm",
+   "gift": "gone",
+   "card": "close",
+   "path": [
+    [
+     0,
+     0.3,
+     1.95,
+     4.3,
+     0.0,
+     1.92,
+     1.0,
+     0,
+     40
+    ],
+    [
+     1,
+     0.25,
+     1.95,
+     4.15,
+     0.0,
+     1.92,
+     1.0,
+     0,
+     40
+    ]
+   ]
+  },
+  {
+   "id": "sl-orbit",
+   "length": 2.5,
+   "world": "clearing",
+   "camera": "drift",
+   "actor": "smile",
+   "weather": "none",
+   "grade": "warm",
+   "gift": "gone",
+   "card": "orbit",
+   "path": [
+    [
+     0,
+     1.7,
+     1.95,
+     4.6,
+     0.0,
+     1.9,
+     1.0,
+     0,
+     40
+    ],
+    [
+     1,
+     1.2,
+     1.95,
+     4.5,
+     0.0,
+     1.9,
+     1.0,
+     0,
+     40
+    ]
+   ]
+  },
+  {
+   "id": "sl-beside",
+   "length": 2.5,
+   "world": "finale",
+   "camera": "drift",
+   "actor": "joy",
+   "weather": "snow",
+   "grade": "warm",
+   "card": "beside",
+   "path": [
+    [
+     0,
+     1.05,
+     2.0,
+     4.3,
+     1.0,
+     1.95,
+     1.1,
+     0,
+     40
+    ],
+    [
+     1,
+     0.95,
+     2.0,
+     4.2,
+     1.02,
+     1.95,
+     1.1,
+     0,
+     40
+    ]
+   ]
+  }
+ ]
+}

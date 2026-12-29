@@ -1,0 +1,27 @@
+{
+  "name": "voxel-cinema-film",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.20" },
+  "scripts": {
+    "setup": "playwright install chromium --only-shell",
+    "doctor": "node tools/cli.js doctor",
+    "validate": "node tools/cli.js validate",
+    "analyze": "node tools/cli.js analyze",
+    "roughcut": "node tools/cli.js roughcut",
+    "board": "node tools/cli.js board",
+    "still": "node tools/cli.js still",
+    "preview": "node tools/cli.js preview",
+    "render": "node tools/cli.js render",
+    "qa": "node tools/cli.js qa",
+    "package": "node tools/cli.js package"
+  },
+  "dependencies": {
+    "@fontsource/abril-fatface": "6.0.0",
+    "@fontsource/bebas-neue": "6.0.0",
+    "fflate": "0.8.4",
+    "playwright": "1.66.1",
+    "three": "0.188.0"
+  }
+}
